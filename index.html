@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop cart</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- navbar here -->
+    <header id="header-section" class="top-header">
+        <nav class="navbar flex container">
+            <a class="logo">Buzz<span>Buy.</span></a>
+
+            <ul class="navlist flex">
+                <li><a href="#hero-section" id="home" class="link link-active" onclick="ActiveHome()">home</a></li>
+                <li><a href="#shop-section" id="shop" class="link" onclick="ActiveShop()">shop</a></li>
+                <li><a href="#contact-section" id="contact" class="link" onclick="ActiveContact()">contact</a></li>
+                <li class="nav-icons flex">
+                    <a onclick="toggleSearchBtn()" class="icon"><i class="fa-solid fa-magnifying-glass"></i></a>
+                    <a href="#" class="icon"><i class="fa-solid fa-user"></i></a>
+                    <a href="#" class="icon icon-active"><i class="fa-solid fa-shopping-bag link-active"></i></a>
+                </li>
+
+            </ul>
+
+               <!-- user,search and cart icons for mobile   -->
+            <ul class="ham-header-icons ham-nav-icon">
+                <li class="ham-nav-icon">
+                    <a onclick="toggleSearchBtn()" class="ham-icon"><i class="fa-solid fa-magnifying-glass"></i></a>
+                    <a href="#" class="ham-icon"><i class="fa-solid fa-user"></i></a>
+                    <a href="#" class="ham-icon icon-active"><i class="fa-solid fa-shopping-bag "></i></a>
+                </li>
+
+            </ul>
+
+            <!-- hamberger icon for mobile -->
+            <a onclick="hamToggle()" class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </a>
+        </nav>
+    </header>
+
+
+    <!-- hamberger nav for mobile -->
+
+    <div class="ham-nav" id="ham">
+        <ul class="ham-navlist">
+            <li><a href="#hero-section" class="ham-link ">home</a></li>
+            <li><a href="#shop-section" class="ham-link">shop</a></li>
+            <li><a href="#contact-section" class="ham-link">contact</a></li>
+            <!-- <li class="ham-nav-icons flex">
+                    <a href="#" class="ham-icon"><i class="fa-solid fa-magnifying-glass"></i></a>
+                    <a href="#" class="ham-icon"><i class="fa-solid fa-user"></i></a>
+                    <a href="#" class="ham-icon icon-active"><i class="fa-solid fa-shopping-bag "></i></a>
+                </li> -->
+
+        </ul>
+    </div>
+
+
+    <!-- search input for search btn -->
+     <div  id="search-btn" class="search-input">
+        <input type="text" placeholder="Search Products..." >
+     </div>
+
+
+    <!-- sections here -->
+    <main id="main">
+        <section id="hero-section" class="hero">
+            <div class="hero-content flex container">
+                <div>
+                    <h3>Summer Fashion</h3>
+                    <h1>New Collection</h1>
+                    <h4>Big sale of this week up to <span>30%</span></h4>
+                    <button>Shop Now</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- categery section -->
+        <section class="section">
+            <div class="catagory-container container">
+                <div class="catagory">
+                    <img src="images/formen.jpg" alt="">
+                    <button>For Men's</button>
+                </div>
+                <div class="catagory">
+                    <img src="images/forkids.jpg" alt="">
+                    <button>For Kid's</button>
+                </div>
+                <div class="catagory">
+                    <img src="images/accessories.jpg" alt="">
+                    <button>For Accessories</button>
+                </div>
+                <div class="catagory">
+                    <img src="images/forwomen.jpg" alt="">
+                    <button>For Women's</button>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- product section -->
+
+
+        <section id="shop-section" class="section">
+            <div class="container">
+                <h2>New product</h2>
+                <div class="line"></div>
+                <div class="card-container flex wrap">
+                    <div class="card">
+                        <img src="images/menshoes.jpg" alt="">
+                        <div class="card-content">
+                            <p class="title">Leather Black Handbag Out Edition</p>
+                            <div class="price">
+                                <!-- <del>$150.00</del> -->
+                                <span class="amount">$100.00</span>
+                            </div>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="card sale">
+                        <img src="images/handbag.jpg" alt="">
+                        <div class="card-content">
+                            <p class="title">Leather Black Handbag Out Edition</p>
+                            <div class="price">
+                                <del>$150.00</del>
+                                <span class="amount">$100.00</span>
+                            </div>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="card new">
+                        <img src="images/suit1.jpg" alt="">
+                        <div class="card-content">
+                            <p class="title">Leather Black Handbag Out Edition</p>
+                            <div class="price">
+                                <!-- <del>$150.00</del> -->
+                                <span class="amount">$100.00</span>
+                            </div>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="card new">
+                        <img src="images/suit2.jpg" alt="">
+                        <div class="card-content">
+                            <p class="title">Leather Black Handbag Out Edition</p>
+                            <div class="price">
+                                <!-- <del>$150.00</del> -->
+                                <span class="amount">$100.00</span>
+                            </div>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- card section -->
+
+
+        <section class="section">
+            <div class="sale-container">
+                <h3>New Trend 2025</h3>
+                <h1>Women's Collection</h1>
+                <div class="line"></div>
+                <h4>Big Sale of Thsi Week</h4>
+                <button>Shop Now</button>
+            </div>
+        </section>
+
+
+        <!-- best sale section -->
+
+
+        <section class="section">
+            <div class="container">
+                <h2>Best Sale</h2>
+                <div class="line"></div>
+
+                <div class="card-container flex wrap">
+                    <div class="card">
+                        <img src="images/bag1.jpg" alt="">
+                        <div class="card-content">
+                            <p class="title">Leather Black Handbag Out Edition</p>
+                            <div class="price">
+                                <!-- <del>$150.00</del> -->
+                                <span class="amount">$100.00</span>
+                            </div>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="card new">
+                        <img src="images/umbrella.jpg" alt="">
+                        <div class="card-content">
+                            <p class="title">Leather Black Handbag Out Edition</p>
+                            <div class="price">
+                                <!-- <del>$150.00</del> -->
+                                <span class="amount">$100.00</span>
+                            </div>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="card ">
+                        <img src="images/braclet.jpg" alt="">
+                        <div class="card-content">
+                            <p class="title">Leather Black Handbag Out Edition</p>
+                            <div class="price">
+                                <!-- <del>$150.00</del> -->
+                                <span class="amount">$100.00</span>
+                            </div>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="card sale">
+                        <img src="images/ladybelt.jpg" alt="">
+                        <div class="card-content">
+                            <p class="title">Leather Black Handbag Out Edition</p>
+                            <div class="price">
+                                <del>$150.00</del>
+                                <span class="amount">$100.00</span>
+                            </div>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="card-container flex wrap">
+                    <div class="card sale">
+                        <img src="images/ladyshoe.jpg" alt="">
+                        <div class="card-content">
+                            <p class="title">Leather Black Handbag Out Edition</p>
+                            <div class="price">
+                                <del>$150.00</del>
+                                <span class="amount">$100.00</span>
+                            </div>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="card new">
+                        <img src="images/handbag2.jpg" alt="">
+                        <div class="card-content">
+                            <p class="title">Leather Black Handbag Out Edition</p>
+                            <div class="price">
+                                <!-- <del>$150.00</del> -->
+                                <span class="amount">$100.00</span>
+                            </div>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="card ">
+                        <img src="images/carrybag.jpg" alt="">
+                        <div class="card-content">
+                            <p class="title">Leather Black Handbag Out Edition</p>
+                            <div class="price">
+                                <!-- <del>$150.00</del> -->
+                                <span class="amount">$100.00</span>
+                            </div>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="card sale">
+                        <img src="images/menshirt.jpg" alt="">
+                        <div class="card-content">
+                            <p class="title">Leather Black Handbag Out Edition</p>
+                            <div class="price">
+                                <del>$150.00</del>
+                                <span class="amount">$100.00</span>
+                            </div>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- features section -->
+
+        <section class="section">
+            <div class="secondary-bg">
+                <div class="container flex wrap">
+                    <div class="box">
+                        <i class="fa-solid fa-truck"></i>
+                        <h5>
+                            <a href="#">Free shipping</a>
+                        </h5>
+                        <p class="des">Free shipping on order over $99</p>
+                    </div>
+                    <div class="box">
+                        <i class="fa-solid fa-money-bill-1"></i>
+                        <h5>
+                            <a href="#">Cash On Delivery</a>
+                        </h5>
+                        <p class="des">The Internet Trend To Repeat</p>
+                    </div>
+                    <div class="box">
+                        <i class="fa-solid fa-gift"></i>
+                        <h5>
+                            <a href="#">Gift For All</a>
+                        </h5>
+                        <p class="des">Recieve Gift When Subscribe</p>
+                    </div>
+                    <div class="box">
+                        <i class="fa-solid fa-clock"></i>
+                        <h5>
+                            <a href="#">Opening All Week</a>
+                        </h5>
+                        <p class="des">6:00 am - 17:00 pm</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- new latest section -->
+
+        <section class="section">
+            <div class="container">
+                <h2>New Latest</h2>
+                <div class="line"></div>
+                <div class="blog-container flex wrap">
+                    <div class="blog-box">
+                        <img src="images/red.jpg" alt="">
+                        <div class="blog-content">
+                            <h3 class="heading">
+                                <a href="#">New Trend 2025</a>
+                            </h3>
+                            <p class="des">Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis, nemo?
+                                Sapiente quae et rem, recusandae a tempora quis mollitia neque!</p>
+                            <a href="#" class="blog-link">Read More</a>
+                        </div>
+                    </div>
+                    <div class="blog-box">
+                        <img src="images/modeling.jpg" alt="">
+                        <div class="blog-content">
+                            <h3 class="heading">
+                                <a href="#">New Trend 2025</a>
+                            </h3>
+                            <p class="des">Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis, nemo?
+                                Sapiente quae et rem, recusandae a tempora quis mollitia neque!</p>
+                            <a href="#" class="blog-link">Read More</a>
+                        </div>
+                    </div>
+                    <div class="blog-box">
+                        <img src="images/goa.jpg" alt="">
+                        <div class="blog-content">
+                            <h3 class="heading">
+                                <a href="#">New Trend 2025</a>
+                            </h3>
+                            <p class="des">Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis, nemo?
+                                Sapiente quae et rem, recusandae a tempora quis mollitia neque!</p>
+                            <a href="#" class="blog-link">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- subscribe section -->
+
+        <section id="contact-section" class="section">
+            <div class="secondary-bg">
+                <form class="container flex wrap colum">
+                    <h3>Sign Up For Send Newsletter</h3>
+                    <div class="input-container flex">
+                        <input type="email" name="email" id="email" placeholder="Your Email" autocomplete="off">
+                    </div>
+
+                    <div class="subs-btn">
+                        <button>Subscribe</button>
+                    </div>
+
+                    <div class="social-icons-container flex">
+                        <div class="social-icons">
+                            <a href="#" class="media">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+                        </div>
+                        <div class="social-icons">
+                            <a href="#" class="media">
+                                <i class="fa-brands fa-twitter"></i>
+                            </a>
+                        </div>
+                        <div class="social-icons">
+                            <a href="#" class="media">
+                                <i class="fa-brands fa-behance"></i>
+                            </a>
+                        </div>
+                        <div class="social-icons">
+                            <a href="#" class="media">
+                                <i class="fa-brands fa-linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- footer -->
+
+    <footer id="footer" class="section">
+        <div class="container footer-container flex wrap">
+            <ul class="footer-list">
+                <li>
+                    <a href="#" class="footer-link">About Us</a>
+                </li>
+                <li>
+                    <a href="#" class="footer-link">Online store</a>
+                </li>
+                <li>
+                    <a href="#" class="footer-link">Blog</a>
+                </li>
+                <li>
+                    <a href="#" class="footer-link">Contact Us</a>
+                </li>
+            </ul>
+            <ul class="footer-list">
+                <li>
+                    <a href="#" class="footer-link">Login/Register</a>
+                </li>
+                <li>
+                    <a href="#" class="footer-link">Your Cart</a>
+                </li>
+                <li>
+                    <a href="#" class="footer-link">Wishlist Items</a>
+                </li>
+                <li>
+                    <a href="#" class="footer-link">Your Checkout</a>
+                </li>
+            </ul>
+            <ul class="footer-list">
+                <li>
+                    <a href="#" class="footer-link">FAQs</a>
+                </li>
+                <li>
+                    <a href="#" class="footer-link">Term of Service</a>
+                </li>
+                <li>
+                    <a href="#" class="footer-link">Private Policy</a>
+                </li>
+                <li>
+                    <a href="#" class="footer-link">returns</a>
+                </li>
+            </ul>
+            <ul class="footer-list">
+                <li class="footer-logo">
+                    <a href="#" class="logo">Buzz<span>Buy.</span></a>
+                </li>
+                <li>
+                    <p class="details">ABC City, XYZ Road</p>
+                </li>
+                <li>
+                    <p class="details">+91 123 46 78</p>
+                </li>
+                <li>
+                    <p class="details">buzzbuy@gamil.com</p>
+                </li>
+            </ul>
+        </div>
+
+        <div class="footer-bottom">
+            <p>Copyright &copy;2025 <a href="#" class="footer-link">BuzzBuy.</a></p>
+        </div>
+    </footer>
+
+
+
+
+
+
+    <script src="main.js"></script>
+    <!-- <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script> -->
+
+</body>
+
+</html>
